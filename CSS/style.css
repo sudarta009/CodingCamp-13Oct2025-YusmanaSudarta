@@ -1,0 +1,164 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+
+:root {
+  --bg-color: #1a1a2e;
+  --container-bg: #2a2a4a;
+  --input-bg: #1f1f3a;
+  --btn-primary: #8a2be2;
+  --btn-secondary: #4a4a7a;
+  --text-primary: #ffffff;
+  --text-secondary: #a9a9d1;
+  --border-color: #3a3a5a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.container {
+  background-color: var(--container-bg);
+  padding: 2rem;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.input-section {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+input[type="text"],
+input[type="date"] {
+  flex-grow: 1;
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  background-color: var(--input-bg);
+  border-radius: 8px;
+  color: var(--text-primary);
+  font-size: 1rem;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+#add-task-btn {
+  background-color: var(--btn-primary);
+  color: white;
+  padding: 0 1.25rem;
+  font-size: 1.5rem;
+}
+
+#add-task-btn:hover {
+  background-color: #7b24c6;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.controls button {
+  padding: 0.75rem 1.5rem;
+  background-color: var(--btn-secondary);
+  color: var(--text-primary);
+}
+
+.controls button:hover {
+  background-color: #5a5a8a;
+}
+
+.task-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.task-table th,
+.task-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.task-table th {
+  color: var(--text-secondary);
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+.task-table .empty-row td {
+  text-align: center;
+  color: var(--text-secondary);
+  padding: 2rem;
+}
+
+.task-item .task-name.completed {
+  text-decoration: line-through;
+  color: var(--text-secondary);
+}
+
+.task-item .action-btn {
+  background: none;
+  padding: 0.25rem;
+  margin-right: 0.5rem;
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+}
+
+.task-item .action-btn:hover {
+  color: var(--text-primary);
+}
+
+.status-btn {
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  border: 1px solid;
+}
+
+.status-btn.pending {
+  background-color: #4a4a7a;
+  border-color: #6a6aac;
+  color: #e0e0ff;
+}
+
+.status-btn.completed {
+  background-color: #28a745;
+  border-color: #3bc45b;
+  color: white;
+}
